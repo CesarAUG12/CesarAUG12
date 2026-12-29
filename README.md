@@ -1,28 +1,40 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=green&width=435&lines=Olá%2C+eu+sou+o+Cesar+Augusto+👋" alt="Typing SVG" />
+  <img src="./assets/banner.svg" alt="Cesar, desenvolvedor front-end, automação e IA" width="100%">
 </p>
 
-Desenvolvedor Full-Stack | Estudante de Análise e Desenvolvimento de Sistemas
--
-📍 São Paulo, SP 
-
-## Sobre Mim 🧑‍💻
-Tenho 21 anos e atuo na área de Tecnologia da Informação desde 2023, com foco em desenvolvimento de software e aprendizado contínuo. Atualmente, curso Análise e Desenvolvimento de Sistemas e sou estagiário de TI no setor de Riscos e Compliance do São Paulo Futebol Clube.
-
-No SPFC, contribuo para a evolução do Portal Interno (PIT), propondo melhorias em UI/UX e soluções técnicas, analisando código, identificando falhas e sugerindo ajustes para a equipe de desenvolvimento, sempre com foco na experiência do usuário e na eficiência dos processos internos.
-
-Anteriormente, atuei como aprendiz de TI, onde tive contato prático com C# .NET e React.js, participando de projetos internos e desenvolvendo uma base sólida em rotinas de desenvolvimento e trabalho em equipe.
-
-Sou proativo, comunicativo e tenho facilidade em aprender na prática. Valorizo o trabalho em equipe, a troca de conhecimento e a construção de soluções que gerem impacto real.
-
-🔗 **Meus Contatos:**  
-- [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cansouza1208@gmail.com)
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cesar-augusto-do-nascimento-souza/)
-- [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=react&logoColor=white)](https://cesar-portfolio-dev.netlify.app/)
-
-## 🚀 Tecnologias
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,ts,nodejs,cs,dotnet,java,html,css,mongodb,git,github" />
+<p align="center">
+  <a href="https://cesar-portfolio-dev.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-121A2E?style=for-the-badge&logo=netlify&logoColor=FF8F6B" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/cesar-augusto-do-nascimento-souza/"><img src="https://img.shields.io/badge/LinkedIn-121A2E?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:cansouza1208@gmail.com"><img src="https://img.shields.io/badge/E--mail-121A2E?style=for-the-badge&logo=gmail&logoColor=FF8F6B" alt="E-mail"></a>
 </p>
 
+## Olá, eu sou o Cesar
 
+Desenvolvedor front-end formado em Análise e Desenvolvimento de Sistemas, de São Paulo.
+
+- **Hoje:** na Mérito Comercial, desenvolvo o front-end do e-commerce e de sistemas internos em React, e apoio a equipe de IA na criação de automações.
+- **Antes:** ConexuScript, São Paulo Futebol Clube e Business Company, com sites, sistemas internos, C# .NET e React.
+- **No dia a dia:** uso IA, como o Claude Code, para desenvolver mais rápido, sempre revisando o resultado.
+
+## Projetos
+
+| Projeto | O que é | Tecnologias |
+| :-- | :-- | :-- |
+| **[Fluxo Finance](https://fluxo-finance.netlify.app/)** | App de controle financeiro, com receitas, despesas, investimentos e orçamento por categoria | HTML, CSS, JavaScript, Supabase |
+| **[Estação Pet Chic](https://www.estacaopetchic.com.br)** | Site de um pet shop, com agendamento pelo WhatsApp | HTML, CSS, JavaScript |
+| **[ITA Mudanças](https://itamudanca.com.br)** ([código](https://github.com/CesarAUG12/ITA-Mudanca)) | Site de uma empresa de mudanças, com pedido de orçamento | HTML, CSS, JavaScript |
+| **[Sorteio FC](https://sorteio-fc.netlify.app/)** ([código](https://github.com/CesarAUG12/Sorteio-FC)) | Sorteador de times para futebol e campeonatos de FIFA | HTML, CSS, JavaScript |
+
+## Tecnologias
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=react,js,ts,html,css" alt="React, JavaScript, TypeScript, HTML e CSS">
+
+**Back-end e ferramentas**
+
+<img src="https://skillicons.dev/icons?i=java,cs,dotnet,nodejs,mysql,git,github" alt="Java, C#, .NET, Node.js, MySQL, Git e GitHub">
+
+---
+
+<p align="center"><code>return evoluir(dia + 1);</code></p>
